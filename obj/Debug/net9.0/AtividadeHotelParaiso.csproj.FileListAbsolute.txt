@@ -1,0 +1,14 @@
+C:\Users\53278369831\Desktop\AtividadeHotelParaiso\bin\Debug\net9.0\AtividadeHotelParaiso.exe
+C:\Users\53278369831\Desktop\AtividadeHotelParaiso\bin\Debug\net9.0\AtividadeHotelParaiso.deps.json
+C:\Users\53278369831\Desktop\AtividadeHotelParaiso\bin\Debug\net9.0\AtividadeHotelParaiso.runtimeconfig.json
+C:\Users\53278369831\Desktop\AtividadeHotelParaiso\bin\Debug\net9.0\AtividadeHotelParaiso.dll
+C:\Users\53278369831\Desktop\AtividadeHotelParaiso\bin\Debug\net9.0\AtividadeHotelParaiso.pdb
+C:\Users\53278369831\Desktop\AtividadeHotelParaiso\obj\Debug\net9.0\AtividadeHotelParaiso.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\53278369831\Desktop\AtividadeHotelParaiso\obj\Debug\net9.0\AtividadeHotelParaiso.AssemblyInfoInputs.cache
+C:\Users\53278369831\Desktop\AtividadeHotelParaiso\obj\Debug\net9.0\AtividadeHotelParaiso.AssemblyInfo.cs
+C:\Users\53278369831\Desktop\AtividadeHotelParaiso\obj\Debug\net9.0\AtividadeHotelParaiso.csproj.CoreCompileInputs.cache
+C:\Users\53278369831\Desktop\AtividadeHotelParaiso\obj\Debug\net9.0\AtividadeHotelParaiso.dll
+C:\Users\53278369831\Desktop\AtividadeHotelParaiso\obj\Debug\net9.0\refint\AtividadeHotelParaiso.dll
+C:\Users\53278369831\Desktop\AtividadeHotelParaiso\obj\Debug\net9.0\AtividadeHotelParaiso.pdb
+C:\Users\53278369831\Desktop\AtividadeHotelParaiso\obj\Debug\net9.0\AtividadeHotelParaiso.genruntimeconfig.cache
+C:\Users\53278369831\Desktop\AtividadeHotelParaiso\obj\Debug\net9.0\ref\AtividadeHotelParaiso.dll
